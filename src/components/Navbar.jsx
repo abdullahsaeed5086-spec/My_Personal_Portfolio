@@ -2,12 +2,15 @@ import React from "react";
 
 const Navbar = () => {
   return (
+    // Portfolio
     <>
       <div className="container nav_bar"
       data-aos="fade-down"
       data-aos-duration="1000" 
       >
-        <div className="left nav_items">Portfolio</div>
+        <div className="left nav_items"><a href="#" className="nav_items">
+         Portfolio
+          </a></div>
         <div className="right">
           <a href="#home" className="nav_items">
             Home

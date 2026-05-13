@@ -9,7 +9,7 @@ useEffect(() => {
  const options={
   strings:["Welcome to my profile",
         "My Name is Abdullah Saeed",
-        "I'm full Front End Developer",
+        "I'm a junior Front End Developer",
         " (React JS)",],
          typeSpeed: 50,
       backSpeed: 50,
@@ -32,12 +32,12 @@ const typed= new Typed(typedRef.current ,options)
       data-aos-duration="1000" >
           <h1  ref={typedRef}> </h1>
           <a
-            href={pdf}
-            download="resume.pdf"
-            className="btn btn-outline-warning my-3"
-          >
-            Download Resume
-          </a>
+  href={pdf}
+  download="resume.pdf"
+  className="btn btn-outline-warning my-3 custom-btn" // 'custom-btn' add karein
+>
+  Download Resume
+</a>
         </div>
         <div className="right">
           <div className="img"  data-aos="fade-up-left" data-aos-duration="1000" >
